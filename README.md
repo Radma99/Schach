@@ -32,7 +32,8 @@ klemmbaustein-schach/
 ├─ assets/             Feld- und Figuren-SVGs
 ├─ vorschau.html       Übersicht aller SVGs
 ├─ MISSIONEN.md        Aufgabenblatt für den/die Schüler:in
-└─ README.md           diese Datei (für Betreuer)
+├─ README.md           diese Datei (für Betreuer)
+└─ LICENSE             Lizenz (CC BY-NC 4.0)
 ```
 
 ---
@@ -85,5 +86,13 @@ Dieses Projekt ist als **Lernmaterial für ein Schülerpraktikum** entstanden un
 - Alle Grafiken (Felder und Figuren) sind eigene, selbst gezeichnete SVGs. Sie enthalten keine fremden Bilder oder Logos.
 - Im gesamten Projekt wird neutral von „Klemmbausteinen“ gesprochen. Das Projekt steht in keiner Verbindung zu einem Hersteller von Klemmbausteinen und wird von keinem Hersteller unterstützt.
 - Die Spielfiguren sind im Stil bekannter Klemmbaustein-Figuren gestaltet. Solche Figurenformen können als Marke geschützt sein.
-- **Nutzung für Schule, Praktikum, Unterricht und private Lernzwecke:** gern.
-- **Kommerzielle Nutzung** (z. B. Verkauf, Veröffentlichung als Produkt, Werbung): Bitte vorher selbst prüfen, ob Markenrechte Dritter betroffen sind. Dafür übernehmen wir keine Verantwortung.
+- **Nutzung für Schule, Praktikum, Unterricht und private Lernzwecke:** gern, unter Nennung des Urhebers.
+- **Kommerzielle Nutzung ist nicht erlaubt** (siehe Lizenz).
+
+## Lizenz
+
+© 2026 Max Radmacher. Dieses Projekt (Code, Texte und Grafiken) steht unter der Lizenz
+[Creative Commons Namensnennung – Nicht kommerziell 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.de).
+Den vollständigen Lizenztext findest du in der Datei [LICENSE](LICENSE).
+
+Du darfst das Material kopieren, weitergeben und verändern, solange du den Urheber nennst, auf die Lizenz hinweist und es **nicht kommerziell** nutzt.
