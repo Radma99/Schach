@@ -1,33 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
   <title>König (Weiß)</title>
   <!-- Schatten am Boden -->
-  <ellipse cx="50" cy="95" rx="32" ry="3.5" fill="#000000" opacity="0.25"/>
-  <!-- Bodenplatte -->
-  <rect x="18" y="84" width="64" height="9" rx="2.5" fill="#f4f4f1" stroke="#2b2f36" stroke-width="3"/>
-  <rect x="21.5" y="87" width="25.6" height="2.5" rx="1.2" fill="#ffffff"/>
-  <!-- Kreuz aus 1x1-Steinen -->
-  <rect x="45" y="1" width="10" height="8" rx="2" fill="#f4f4f1" stroke="#2b2f36" stroke-width="3"/>
-  <rect x="47.5" y="3" width="3" height="3" rx="1" fill="#ffffff"/>
-  <rect x="31" y="13" width="10" height="8" rx="2" fill="#f4f4f1" stroke="#2b2f36" stroke-width="3"/>
-  <rect x="33.5" y="15" width="3" height="3" rx="1" fill="#ffffff"/>
-  <rect x="59" y="13" width="10" height="8" rx="2" fill="#f4f4f1" stroke="#2b2f36" stroke-width="3"/>
-  <rect x="61.5" y="15" width="3" height="3" rx="1" fill="#ffffff"/>
-  <rect x="43" y="8" width="14" height="12" rx="2.5" fill="#f4f4f1" stroke="#2b2f36" stroke-width="3"/>
-  <rect x="44.5" y="15.5" width="11" height="3" fill="#c9ccd1"/>
-  <rect x="46.5" y="11" width="5.6" height="2.5" rx="1.2" fill="#ffffff"/>
-  <rect x="29" y="20" width="42" height="11" rx="2.5" fill="#f4f4f1" stroke="#2b2f36" stroke-width="3"/>
-  <rect x="30.5" y="26.5" width="39" height="3" fill="#c9ccd1"/>
-  <rect x="32.5" y="23" width="16.8" height="2.5" rx="1.2" fill="#ffffff"/>
-  <rect x="43" y="31" width="14" height="11" rx="2.5" fill="#f4f4f1" stroke="#2b2f36" stroke-width="3"/>
-  <rect x="44.5" y="37.5" width="11" height="3" fill="#c9ccd1"/>
-  <rect x="46.5" y="34" width="5.6" height="2.5" rx="1.2" fill="#ffffff"/>
-  <!-- Hohe Saeule -->
-  <rect x="25" y="42" width="50" height="7" rx="2.5" fill="#f4f4f1" stroke="#2b2f36" stroke-width="3"/>
-  <rect x="28.5" y="45" width="20" height="2.5" rx="1.2" fill="#ffffff"/>
-  <rect x="30" y="66" width="40" height="18" rx="2.5" fill="#f4f4f1" stroke="#2b2f36" stroke-width="3"/>
-  <rect x="31.5" y="79.5" width="37" height="3" fill="#c9ccd1"/>
-  <rect x="33.5" y="69" width="16" height="2.5" rx="1.2" fill="#ffffff"/>
-  <rect x="32" y="49" width="36" height="17" rx="2.5" fill="#f4f4f1" stroke="#2b2f36" stroke-width="3"/>
-  <rect x="33.5" y="61.5" width="33" height="3" fill="#c9ccd1"/>
-  <rect x="35.5" y="52" width="14.4" height="2.5" rx="1.2" fill="#ffffff"/>
+  <ellipse cx="50" cy="95" rx="28" ry="3.5" fill="#000000" opacity="0.25"/>
+  <!-- Umhang (hinter dem Koerper) -->
+  <polygon points="35,51 65,51 80,92 20,92" fill="#c8262b" stroke="#2b2f36" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Beine -->
+  <rect x="31" y="79" width="18.5" height="14" rx="1.5" fill="#d9dce1" stroke="#2b2f36" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="50.5" y="79" width="18.5" height="14" rx="1.5" fill="#d9dce1" stroke="#2b2f36" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Huefte -->
+  <rect x="31" y="74" width="38" height="5" rx="1" fill="#d9dce1" stroke="#2b2f36" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Arme -->
+  <polygon points="37,52 30,53 21,69 28,73 34,61" fill="#f4f4f1" stroke="#2b2f36" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="63,52 70,53 79,69 72,73 66,61" fill="#f4f4f1" stroke="#2b2f36" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Oberkoerper -->
+  <polygon points="37,51 63,51 69,74 31,74" fill="#f4f4f1" stroke="#2b2f36" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="39,54 45,54 42,70 35,70" fill="#ffffff" opacity="0.6"/>
+  <!-- Haende -->
+  <circle cx="24" cy="75" r="4.5" fill="#ffd21f" stroke="#2b2f36" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="24" cy="75.5" r="1.8" fill="#d9a800"/>
+  <circle cx="76" cy="75" r="4.5" fill="#ffd21f" stroke="#2b2f36" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="76" cy="75.5" r="1.8" fill="#d9a800"/>
+  <!-- Hals, Noppe und Kopf -->
+  <rect x="45" y="47" width="10" height="5" fill="#ffd21f" stroke="#2b2f36" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="44" y="24" width="12" height="6" rx="1.5" fill="#ffd21f" stroke="#2b2f36" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="38" y="28" width="24" height="21" rx="6" fill="#ffd21f" stroke="#2b2f36" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Gesicht -->
+  <circle cx="45" cy="37" r="1.9" fill="#2b2f36"/>
+  <circle cx="55" cy="37" r="1.9" fill="#2b2f36"/>
+  <path d="M44.5 42.5 Q50 46.5 55.5 42.5" fill="none" stroke="#2b2f36" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Bart -->
+  <path d="M40 41 Q41 53 50 53 Q59 53 60 41 Q55 45 50 45 Q45 45 40 41 Z" fill="#6b3f1f" stroke="#2b2f36" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Koenig: Krone mit Kreuz -->
+  <rect x="48" y="2" width="4" height="14" rx="0.5" fill="#f5b800" stroke="#2b2f36" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="44" y="5.5" width="12" height="4" rx="0.5" fill="#f5b800" stroke="#2b2f36" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="37,29 63,29 64,16 57,21 50,14 43,21 36,16" fill="#f5b800" stroke="#2b2f36" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="50" cy="24" r="2" fill="#c8262b"/>
 </svg>
