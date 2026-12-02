@@ -78,6 +78,12 @@ Puffer ist bewusst eingeplant: Mission 5 dauert erfahrungsgemäß am längsten. 
 
 ---
 
-## Hinweis zu Marken
+## Hinweis zur Nutzung durch Dritte
 
-Im gesamten Projekt wird neutral von „Klemmbausteinen“ gesprochen, Markennamen kommen nicht vor. Die Figuren sind eigene, selbst gezeichnete Spielfiguren im Klemmbaustein-Stil.
+Dieses Projekt ist als **Lernmaterial für ein Schülerpraktikum** entstanden und wird nur zu diesem Zweck öffentlich bereitgestellt.
+
+- Alle Grafiken (Felder und Figuren) sind eigene, selbst gezeichnete SVGs. Sie enthalten keine fremden Bilder oder Logos.
+- Im gesamten Projekt wird neutral von „Klemmbausteinen“ gesprochen. Das Projekt steht in keiner Verbindung zu einem Hersteller von Klemmbausteinen und wird von keinem Hersteller unterstützt.
+- Die Spielfiguren sind im Stil bekannter Klemmbaustein-Figuren gestaltet. Solche Figurenformen können als Marke geschützt sein.
+- **Nutzung für Schule, Praktikum, Unterricht und private Lernzwecke:** gern.
+- **Kommerzielle Nutzung** (z. B. Verkauf, Veröffentlichung als Produkt, Werbung): Bitte vorher selbst prüfen, ob Markenrechte Dritter betroffen sind. Dafür übernehmen wir keine Verantwortung.
