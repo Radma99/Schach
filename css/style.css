@@ -1,0 +1,285 @@
+/* =========================================================
+   Klemmbaustein-Schach – Gestaltung
+   =========================================================
+   Hier stehen alle Farben und Größen der Seite.
+   Tipp: Ändere eine Farbe, speichere und lade den Browser neu (F5)!
+   ========================================================= */
+
+
+/* ---------- Farben und Größen an einem Ort ---------- */
+:root {
+  --himmel: #7cc6f2;            /* Hintergrund der Seite */
+  --himmel-noppe: #8fd0f5;      /* Noppen im Hintergrund */
+  --gelb: #ffcd29;              /* Überschrift-Stein */
+  --gelb-dunkel: #d9a400;
+  --rot: #e3342f;
+  --gruen: #3dbb5b;
+  --karte: #ffffff;
+  --text: #2b2f36;
+  --rahmen: #6b4423;            /* Holzrahmen um das Brett */
+  --rahmen-dunkel: #4a2e15;
+
+  /* So groß ist ein Feld. min() sorgt dafür, dass es auch auf kleinen Bildschirmen passt. */
+  --feldgroesse: min(72px, 10.5vw);
+}
+
+
+/* ---------- Ganze Seite ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background-color: var(--himmel);
+  /* Viele kleine Kreise = Noppen-Muster im Hintergrund */
+  background-image: radial-gradient(circle, var(--himmel-noppe) 9px, transparent 10px);
+  background-size: 36px 36px;
+}
+
+
+/* ---------- Überschrift ---------- */
+.kopf {
+  text-align: center;
+  padding: 28px 16px 8px;
+}
+
+.kopf h1 {
+  position: relative;
+  display: inline-block;
+  margin: 18px 0 8px;
+  padding: 12px 32px;
+  font-size: clamp(26px, 5vw, 44px);
+  letter-spacing: 1px;
+  color: var(--text);
+  background: var(--gelb);
+  border-radius: 8px;
+  /* Unten dunkler Rand = sieht aus wie ein dicker Stein */
+  box-shadow: 0 8px 0 var(--gelb-dunkel), 0 12px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* Noppen oben auf dem Überschrift-Stein */
+.kopf h1::before {
+  content: "";
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  top: -12px;
+  height: 14px;
+  background-image: radial-gradient(ellipse 13px 7px at center 7px, var(--gelb) 92%, transparent 100%);
+  background-size: 44px 14px;
+  background-repeat: repeat-x;
+  background-position: center;
+}
+
+.untertitel {
+  margin: 14px 0 0;
+  font-size: 16px;
+}
+
+
+/* ---------- Spielbereich: Brett links, Seitenleiste rechts ---------- */
+.spielbereich {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 28px;
+  padding: 16px;
+}
+
+
+/* ---------- Das Brett ---------- */
+.brett-rahmen {
+  padding: 14px;
+  background: var(--rahmen);
+  border-radius: 14px;
+  box-shadow: 0 8px 0 var(--rahmen-dunkel), 0 14px 26px rgba(0, 0, 0, 0.3);
+}
+
+.brett {
+  display: grid;
+  grid-template-columns: repeat(8, var(--feldgroesse));
+  grid-template-rows: repeat(8, var(--feldgroesse));
+}
+
+/* Ein einzelnes Feld. Darin liegen zwei Bilder übereinander: Feld und Figur */
+.feld {
+  position: relative;
+  width: var(--feldgroesse);
+  height: var(--feldgroesse);
+  cursor: pointer;
+}
+
+.feld img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  /* Die Bilder sollen nicht "gezogen" werden, wenn man klickt */
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Wenn die Maus über einem Feld ist, wird die Figur ein kleines Stück angehoben */
+.feld:hover .figur {
+  transform: translateY(-3px);
+}
+
+.figur {
+  transition: transform 0.12s;
+}
+
+
+/* ---------- Markierungen für die Missionen ----------
+   Diese Klassen sind schon fertig – du musst sie in JavaScript
+   nur noch an ein Feld hängen, z. B. mit
+   feld.classList.add("ausgewaehlt");
+   ------------------------------------------------------ */
+
+/* Mission 1: ausgewähltes Feld */
+.feld.ausgewaehlt::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 5px solid var(--gelb);
+  border-radius: 6px;
+  box-shadow: inset 0 0 14px rgba(255, 205, 41, 0.9);
+  pointer-events: none;
+}
+
+.feld.ausgewaehlt .figur {
+  transform: translateY(-6px);
+}
+
+/* Mission 6: hierhin darf die Figur ziehen (leeres Feld) */
+.feld.moeglicher-zug::after {
+  content: "";
+  position: absolute;
+  left: 32%;
+  top: 32%;
+  width: 36%;
+  height: 36%;
+  background: var(--gruen);
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+/* Mission 6: hier kann eine gegnerische Figur geschlagen werden */
+.feld.schlagbar::after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border: 5px solid var(--rot);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* Mission 7: Der König steht im Schach */
+.feld.im-schach {
+  animation: blinken 0.9s infinite alternate;
+}
+
+.feld.im-schach::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, rgba(227, 52, 47, 0.85) 20%, rgba(227, 52, 47, 0) 75%);
+  pointer-events: none;
+}
+
+@keyframes blinken {
+  from { filter: brightness(1); }
+  to   { filter: brightness(1.25); }
+}
+
+
+/* ---------- Seitenleiste mit Karten ---------- */
+.seitenleiste {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 280px;
+  max-width: 100%;
+}
+
+.karte {
+  padding: 16px 20px;
+  background: var(--karte);
+  border-radius: 12px;
+  box-shadow: 0 6px 0 #c9d6e0, 0 10px 18px rgba(0, 0, 0, 0.15);
+}
+
+.karte h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #5a6470;
+}
+
+.am-zug-text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 22px;
+}
+
+/* Kleiner Stein, der zeigt, wer dran ist (hell = Weiß) */
+.zug-stein {
+  display: inline-block;
+  width: 30px;
+  height: 22px;
+  background: #f4f4f1;
+  border: 3px solid #2b2f36;
+  border-radius: 4px;
+}
+
+/* Wenn die Anzeige die Klasse "schwarz-am-zug" bekommt, wird der Stein dunkel */
+.schwarz-am-zug .zug-stein {
+  background: #3b4049;
+}
+
+/* Meldungen wie "Schach!" */
+.meldung {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  color: #ffffff;
+  background: var(--rot);
+  border-radius: 8px;
+}
+
+/* Solange keine Meldung da ist, wird der rote Kasten versteckt */
+.meldung:empty {
+  display: none;
+}
+
+/* Bereich für geschlagene Figuren */
+.geschlagene-figuren {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  min-height: 48px;
+}
+
+.geschlagene-figuren img {
+  width: 40px;
+  height: 40px;
+}
+
+/* Text, solange noch nichts geschlagen wurde */
+.geschlagene-figuren:empty::before {
+  content: "Noch keine – los geht's!";
+  color: #8a949e;
+  font-style: italic;
+}

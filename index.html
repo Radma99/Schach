@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Klemmbaustein-Schach</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Kopfbereich mit der Überschrift -->
+  <header class="kopf">
+    <h1>Klemmbaustein-Schach</h1>
+    <p class="untertitel">Programmiert von: <strong>Dein Name</strong></p>
+  </header>
+
+  <main class="spielbereich">
+
+    <!-- Hier wird das Brett hineingebaut (das macht zeichneBrett() in js/spiel.js) -->
+    <div class="brett-rahmen">
+      <div id="brett" class="brett"></div>
+    </div>
+
+    <!-- Die Seitenleiste neben dem Brett -->
+    <aside class="seitenleiste">
+
+      <section id="am-zug-anzeige" class="karte">
+        <h2>Spielstand</h2>
+        <p class="am-zug-text">
+          <span class="zug-stein"></span>
+          Am Zug: <strong id="am-zug">Weiß</strong>
+        </p>
+        <!-- Hier können später Meldungen wie "Schach!" stehen -->
+        <p id="meldung" class="meldung"></p>
+      </section>
+
+      <section class="karte">
+        <h2>Geschlagene Figuren</h2>
+        <div id="geschlagene-figuren" class="geschlagene-figuren"></div>
+      </section>
+
+    </aside>
+  </main>
+
+  <!-- Das JavaScript kommt ganz am Ende, damit das Brett-Element schon existiert -->
+  <script src="js/spiel.js"></script>
+</body>
+</html>

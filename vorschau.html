@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Vorschau: Alle Klemmbaustein-Grafiken</title>
+  <style>
+    body {
+      font-family: "Trebuchet MS", Arial, sans-serif;
+      background: #fdf6e3;
+      color: #3a2f25;
+      margin: 24px;
+    }
+    h1 { margin-top: 0; }
+    h2 { margin-top: 32px; }
+    .reihe {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: flex-end;
+    }
+    figure {
+      margin: 0;
+      text-align: center;
+      font-size: 13px;
+    }
+    /* Ein Feld mit einer Figur obendrauf – so wie im Spiel */
+    .feld {
+      position: relative;
+      display: inline-block;
+    }
+    .feld img {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    .feld img.figur {
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+    .gross { width: 100px; height: 100px; }
+    .klein { width: 60px; height: 60px; }
+    .mini  { width: 40px; height: 40px; }
+  </style>
+</head>
+<body>
+  <h1>Vorschau: Alle Grafiken</h1>
+  <p>Diese Seite zeigt alle SVG-Dateien. Damit kannst du prüfen, ob alles gut aussieht.</p>
+
+  <h2>Felder</h2>
+  <div class="reihe">
+    <figure><img class="gross" src="assets/feld-hell.svg" alt="Helles Feld"><figcaption>feld-hell.svg</figcaption></figure>
+    <figure><img class="gross" src="assets/feld-dunkel.svg" alt="Dunkles Feld"><figcaption>feld-dunkel.svg</figcaption></figure>
+  </div>
+
+  <h2>Figuren groß (100 px)</h2>
+  <div class="reihe" id="gross"></div>
+
+  <h2>Figuren klein (60 px) – auf hellen und dunklen Feldern</h2>
+  <div class="reihe" id="klein-hell"></div>
+  <br>
+  <div class="reihe" id="klein-dunkel"></div>
+
+  <h2>Figuren winzig (40 px)</h2>
+  <div class="reihe" id="mini"></div>
+
+  <script>
+    // Alle Figuren-Namen (so heißen auch die Dateien)
+    const figurenNamen = [
+      "w-koenig", "w-dame", "w-turm", "w-laeufer", "w-springer", "w-bauer",
+      "s-koenig", "s-dame", "s-turm", "s-laeufer", "s-springer", "s-bauer"
+    ];
+
+    // Baut ein Feld mit einer Figur darauf und hängt es in den Bereich "zielId"
+    function zeigeFigur(zielId, name, feldArt, groesse) {
+      const ziel = document.getElementById(zielId);
+
+      const figure = document.createElement("figure");
+      const feld = document.createElement("div");
+      feld.className = "feld " + groesse;
+
+      const feldBild = document.createElement("img");
+      feldBild.src = "assets/feld-" + feldArt + ".svg";
+      feldBild.alt = "";
+      feld.appendChild(feldBild);
+
+      const figurBild = document.createElement("img");
+      figurBild.className = "figur";
+      figurBild.src = "assets/figuren/" + name + ".svg";
+      figurBild.alt = name;
+      feld.appendChild(figurBild);
+
+      figure.appendChild(feld);
+
+      const unterschrift = document.createElement("figcaption");
+      unterschrift.textContent = name;
+      figure.appendChild(unterschrift);
+
+      ziel.appendChild(figure);
+    }
+
+    for (let i = 0; i < figurenNamen.length; i++) {
+      let feldArt = "hell";
+      if (i % 2 === 1) {
+        feldArt = "dunkel";
+      }
+      zeigeFigur("gross", figurenNamen[i], feldArt, "gross");
+      zeigeFigur("klein-hell", figurenNamen[i], "hell", "klein");
+      zeigeFigur("klein-dunkel", figurenNamen[i], "dunkel", "klein");
+      zeigeFigur("mini", figurenNamen[i], feldArt, "mini");
+    }
+  </script>
+</body>
+</html>
