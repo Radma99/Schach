@@ -13,6 +13,22 @@ Und frag ruhig deine Betreuer – dafür sind sie da! 🙂
 
 ---
 
+## 🔴 Deine Stufe: Profi
+
+Du kannst schon programmieren – dann bekommst du **weniger Vorlage und mehr Aufgaben**:
+
+- Fertig sind nur die Optik (HTML, CSS, alle SVGs) und das Brett-Array mit der Startaufstellung.
+- Auch `zeichneBrett()` schreibst du selbst (**Profi-Mission A**, gleich nach dem Warm-up).
+  Bis dahin ist das Brett leer – Schritt 4 vom Warm-up (Klick auf ein Feld) klappt also erst danach.
+- Die **Profi-Pflicht** (ganz unten) gehört bei dir zum Pflichtprogramm, nicht zum Bonus.
+
+Die Tipps unten sind für alle Stufen geschrieben. Nutze sie nur, wenn du wirklich festhängst.
+
+**Wichtig:** Schreib deinen Code so, dass ihn ein Anfänger verstehen kann – kleine, benannte Funktionen,
+`for`-Schleifen statt cleverer Einzeiler, Kommentare auf Deutsch. Bei der Demo am Freitag erklärst du ihn dem Team.
+
+---
+
 ## 📖 So funktioniert unser Brett
 
 In `js/spiel.js` steht ganz oben das **Array** `brett`. Ein Array ist eine Liste.
@@ -71,6 +87,39 @@ Die Meldung in der Konsole kommt aus `console.log(...)` in der Funktion `feldGek
 </details>
 
 - [ ] Mission 0 geschafft!
+
+---
+
+## Profi-Mission A: Das Brett zeichnen 🧱
+
+**Ziel:** Schreibe `zeichneBrett()` – die Funktion, die aus dem Array das Brett auf der Webseite baut.
+Die genauen Anforderungen stehen als Kommentar in `js/spiel.js`.
+
+**Am Ende siehst du:** Das komplette Brett mit allen Figuren. Ein Klick auf ein Feld schreibt Zeile und Spalte in die Konsole.
+
+<details><summary>💡 Tipp 1</summary>
+
+Zwei verschachtelte `for`-Schleifen über Zeile und Spalte. Elemente baust du mit `document.createElement("div")`, einhängen mit `appendChild`.
+</details>
+
+<details><summary>💡 Tipp 2</summary>
+
+`feld.dataset.zeile = zeile;` erzeugt `data-zeile`. Beim Klick liest du es mit `Number(ereignis.currentTarget.dataset.zeile)` wieder aus.
+Hell oder dunkel: Schau dir `(zeile + spalte) % 2` an. Vorher `brettBereich.innerHTML = ""`, sonst wächst das Brett bei jedem Aufruf.
+</details>
+
+<details><summary>💡 Tipp 3</summary>
+
+```js
+const feld = document.createElement("div");
+feld.classList.add("feld");
+feld.dataset.zeile = zeile;
+feld.dataset.spalte = spalte;
+feld.addEventListener("click", feldKlickVerarbeiten);   // diese Funktion schreibst du auch
+```
+</details>
+
+- [ ] Profi-Mission A geschafft!
 
 ---
 
@@ -399,6 +448,21 @@ Rufe sie am Ende von `zeichneBrett()` für den Spieler auf, der gerade dran ist.
 </details>
 
 - [ ] Mission 7 geschafft!
+
+---
+
+## 🔴 Profi-Pflicht
+
+Diese Punkte sind für dich Pflicht (vor den Bonus-Missionen):
+
+- [ ] **Eigener König darf nicht im Schach stehen bleiben:** Züge, nach denen der eigene König angegriffen ist, sind verboten (auch „gefesselte“ Figuren).
+- [ ] **Schachmatt und Patt** erkennen und anzeigen. Danach sind keine Züge mehr möglich.
+- [ ] **Bauernumwandlung** zur Dame.
+- [ ] **Rochade** (kurz und lang) – nur wenn König und Turm noch nicht gezogen haben, die Felder dazwischen frei sind und der König nicht durch ein angegriffenes Feld zieht.
+- [ ] **En passant** schlagen.
+- [ ] **Neues Spiel**-Button, der alles zurücksetzt.
+
+Und wenn du dann noch Zeit hast: **Zug zurücknehmen**, eine **Zug-Historie in Schachnotation** (z. B. `e2-e4`, `Sg1-f3`) oder ein **Computergegner**, der einen zufälligen erlaubten Zug macht.
 
 ---
 
