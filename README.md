@@ -80,4 +80,4 @@ Puffer ist bewusst eingeplant: Mission 5 dauert erfahrungsgemäß am längsten. 
 
 ## Hinweis zu Marken
 
-Im gesamten Projekt wird neutral von „Klemmbausteinen“ gesprochen. Keine Markennamen, keine Minifiguren.
+Im gesamten Projekt wird neutral von „Klemmbausteinen“ gesprochen, Markennamen kommen nicht vor. Die Figuren sind eigene, selbst gezeichnete Spielfiguren im Klemmbaustein-Stil.
