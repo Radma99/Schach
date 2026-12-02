@@ -13,6 +13,22 @@ Und frag ruhig deine Betreuer – dafür sind sie da! 🙂
 
 ---
 
+## 🟢 Deine Stufe: Anfänger
+
+In deiner `js/spiel.js` ist schon **viel vorbereitet**:
+
+- Alle Variablen, die sich das Spiel merken muss (`ausgewaehlteZeile`, `amZug`, `geschlageneFiguren` …)
+- Hilfsfunktionen: `farbeVon`, `artVon`, `andereFarbe`, `findeFeld`, `istWegFrei`, `findeKoenig`
+- Das Grundgerüst von `feldGeklickt` und allen anderen Funktionen
+- Die Anzeige der geschlagenen Figuren
+- Die Zugregel für den **Turm** – als Beispiel, wie so eine Regel aussieht
+
+**Deine Aufgabe:** Fülle die Lücken, die mit `TODO Mission X` markiert sind.
+Suche mit **Strg+F** (Mac: **Cmd+F**) nach `TODO Mission 1`, dann `TODO Mission 2` usw.
+Wenn ein Tipp sagt „Lege eine Variable an“ oder „Schreibe eine Hilfsfunktion“ – die gibt es bei dir schon. Benutze sie einfach!
+
+---
+
 ## 📖 So funktioniert unser Brett
 
 In `js/spiel.js` steht ganz oben das **Array** `brett`. Ein Array ist eine Liste.
