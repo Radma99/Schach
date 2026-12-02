@@ -13,6 +13,21 @@ Und frag ruhig deine Betreuer – dafür sind sie da! 🙂
 
 ---
 
+## 🟡 Deine Stufe: Fortgeschritten
+
+Du hast schon ein bisschen Erfahrung? Super! In deiner `js/spiel.js` ist fertig:
+
+- das Brett-Array und `zeichneBrett()`
+- die Verbindung vom Mausklick zu `feldGeklickt(zeile, spalte)`
+- drei Hilfsfunktionen: `farbeVon(figur)`, `artVon(figur)` und `findeFeld(zeile, spalte)`
+
+Alles andere baust du selbst: eigene Variablen, die Spiellogik, die Zugregeln.
+Überlege dir **vor** dem Tippen kurz, welche Variablen und Funktionen du brauchst.
+Die Tipps sind für dich da – versuch aber, mit Tipp 1 und 2 auszukommen. 💪
+Wenn ein Tipp sagt „Schreibe die Funktion `farbeVon` / `findeFeld`“ – die gibt es bei dir schon.
+
+---
+
 ## 📖 So funktioniert unser Brett
 
 In `js/spiel.js` steht ganz oben das **Array** `brett`. Ein Array ist eine Liste.

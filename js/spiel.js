@@ -1,5 +1,5 @@
 // =========================================================
-//  Klemmbaustein-Schach
+//  Klemmbaustein-Schach  –  Stufe: FORTGESCHRITTEN
 // =========================================================
 //  Diese Datei ist das "Gehirn" des Spiels.
 //  Einiges ist schon fertig, anderes baust du in den Missionen
@@ -31,6 +31,29 @@ let brett = [
   ["w-bauer", "w-bauer",    "w-bauer",   "w-bauer", "w-bauer",  "w-bauer",   "w-bauer",    "w-bauer"],
   ["w-turm",  "w-springer", "w-laeufer", "w-dame",  "w-koenig", "w-laeufer", "w-springer", "w-turm"]
 ];
+
+
+// ---------------------------------------------------------
+//  Hilfsfunktionen (FERTIG) – die darfst du überall benutzen!
+// ---------------------------------------------------------
+
+// Gibt die Farbe einer Figur zurück:   farbeVon("w-turm")  →  "w"
+function farbeVon(figur) {
+  return figur.charAt(0);
+}
+
+// Gibt die Art einer Figur zurück:     artVon("w-turm")  →  "turm"
+function artVon(figur) {
+  return figur.substring(2);
+}
+
+// Sucht das Feld auf der Webseite. Damit kannst du es markieren:
+//   findeFeld(3, 5).classList.add("ausgewaehlt");
+// Achtung: Nach zeichneBrett() sind alle Felder neu – Markierungen also
+// immer NACH dem Zeichnen setzen.
+function findeFeld(zeile, spalte) {
+  return document.querySelector('.feld[data-zeile="' + zeile + '"][data-spalte="' + spalte + '"]');
+}
 
 
 // ---------------------------------------------------------
