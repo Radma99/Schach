@@ -22,6 +22,54 @@ Nur HTML, CSS und Vanilla JavaScript. Kein Framework, kein Build-Tool, kein npm.
 
 ---
 
+## Sprachen und Werkzeuge
+
+### Programmiersprachen
+
+| Sprache | Wofür | Wo | Wie viel arbeitet der Schüler damit? |
+|---------|-------|----|--------------------------------------|
+| **JavaScript** | Spiellogik: Klicks, Züge, Regeln, Schach | `js/spiel.js` | Hauptsächlich – hier passieren alle Missionen |
+| **HTML** | Aufbau der Seite (Überschrift, Brett, Seitenleiste) | `index.html` | Wenig (Warm-up, ggf. Bonus) |
+| **CSS** | Gestaltung: Farben, Größen, Markierungen | `css/style.css` | Wenig (Warm-up, eigenes Farbthema) |
+| SVG | Grafiken der Felder und Figuren | `assets/` | Nicht nötig – ist fertig |
+| Markdown | Aufgabenblatt und diese Anleitung | `*.md` | Nur lesen |
+
+Bewusst **nicht** verwendet: Frameworks (React, Vue …), TypeScript, Node.js/npm, Build-Tools oder Bibliotheken.
+Alles läuft direkt im Browser – so bleibt jede Zeile nachvollziehbar.
+
+### Werkzeuge
+
+**Pflicht**
+- **Visual Studio Code** (kostenlos, [code.visualstudio.com](https://code.visualstudio.com)) als Editor.
+- **Ein aktueller Browser** – am besten **Chrome**, **Edge** oder **Firefox**.
+  Die Entwicklertools (**F12**) sind wichtig: Im Reiter **Konsole** stehen Fehlermeldungen und `console.log`-Ausgaben,
+  im Reiter **Elemente** sieht man die Felder mit `data-zeile` / `data-spalte` und den CSS-Klassen.
+
+**Empfohlene VS-Code-Erweiterungen**
+- **Live Server** (Ritwick Dey) – Browser lädt beim Speichern automatisch neu.
+- **German Language Pack for Visual Studio Code** – VS Code auf Deutsch, falls gewünscht.
+
+**Nützlich in VS Code**
+- `MISSIONEN.md` in der Vorschau öffnen: Rechtsklick auf die Datei → **„Vorschau öffnen“** (oder **Strg+Umschalt+V**, Mac: **Cmd+Shift+V**).
+  Nur so lassen sich die Tipps auf- und zuklappen.
+- **Git** direkt in VS Code über das Symbol **„Quellcodeverwaltung“** in der linken Leiste:
+  Änderungen ansehen, Commit-Nachricht eintippen, committen. Alternativ **GitHub Desktop**.
+- Suchen mit **Strg+F** (Mac: **Cmd+F**), z. B. nach `TODO Mission 3`.
+
+**KI-Tools** (z. B. ChatGPT, Claude, GitHub Copilot) sind erlaubt – aber jede übernommene Zeile muss erklärt werden können.
+Empfehlung: Copilot-Autovervollständigung in den ersten Tagen ausschalten, damit der Schüler selbst tippt und denkt.
+
+### Einrichtung am Montag (Checkliste)
+
+- [ ] VS Code installiert, Erweiterung „Live Server“ installiert
+- [ ] Repository geklont bzw. als ZIP heruntergeladen und den passenden Branch ausgecheckt (siehe [Branches](#branches))
+- [ ] `index.html` mit Live Server geöffnet – das Brett ist sichtbar
+- [ ] Entwicklertools (F12) geöffnet, Konsole gefunden
+- [ ] `MISSIONEN.md` in der Vorschau geöffnet
+- [ ] Git-Name und E-Mail eingerichtet, erster Test-Commit gemacht
+
+---
+
 ## Ordnerstruktur
 
 ```
