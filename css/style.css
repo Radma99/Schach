@@ -19,8 +19,20 @@
   --rahmen: #6b4423;            /* Holzrahmen um das Brett */
   --rahmen-dunkel: #4a2e15;
 
-  /* So groß ist ein Feld. min() sorgt dafür, dass es auch auf kleinen Bildschirmen passt. */
-  --feldgroesse: min(72px, 10.5vw);
+  /* So groß ist ein Feld. Das Brett passt sich an das Browserfenster an:
+     - Breite:  Fensterbreite (100vw) minus Platz für die Seitenleiste, geteilt durch 8 Felder
+     - Höhe:    Fensterhöhe (100vh) minus Platz für die Überschrift, geteilt durch 8 Felder
+     min() nimmt den kleineren Wert, damit das ganze Brett ins Fenster passt.
+     clamp() sorgt dafür, dass ein Feld nie kleiner als 34px und nie größer als 140px wird. */
+  --feldgroesse: clamp(34px, min(calc((100vw - 400px) / 8), calc((100vh - 230px) / 8)), 140px);
+}
+
+/* Schmale Fenster (z. B. Handy): Die Seitenleiste rutscht unter das Brett,
+   also darf das Brett fast die ganze Breite nutzen. */
+@media (max-width: 900px) {
+  :root {
+    --feldgroesse: calc((100vw - 64px) / 8);
+  }
 }
 
 
@@ -44,7 +56,7 @@ body {
 /* ---------- Überschrift ---------- */
 .kopf {
   text-align: center;
-  padding: 28px 16px 8px;
+  padding: 20px 16px 4px;
 }
 
 .kopf h1 {

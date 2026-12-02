@@ -1,28 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
   <title>Turm (Schwarz)</title>
   <!-- Schatten am Boden -->
-  <ellipse cx="50" cy="95" rx="32" ry="3.5" fill="#000000" opacity="0.25"/>
-  <!-- Bodenplatte -->
-  <rect x="21" y="84" width="58" height="9" rx="2.5" fill="#3b4049" stroke="#e9ecef" stroke-width="3"/>
-  <rect x="24.5" y="87" width="23.2" height="2.5" rx="1.2" fill="#6b7380"/>
-  <!-- Zinnen: drei 1x1-Steine mit Noppen -->
-  <rect x="28" y="37" width="10" height="8" rx="2" fill="#3b4049" stroke="#e9ecef" stroke-width="3"/>
-  <rect x="30.5" y="39" width="3" height="3" rx="1" fill="#6b7380"/>
-  <rect x="45" y="37" width="10" height="8" rx="2" fill="#3b4049" stroke="#e9ecef" stroke-width="3"/>
-  <rect x="47.5" y="39" width="3" height="3" rx="1" fill="#6b7380"/>
-  <rect x="62" y="37" width="10" height="8" rx="2" fill="#3b4049" stroke="#e9ecef" stroke-width="3"/>
-  <rect x="64.5" y="39" width="3" height="3" rx="1" fill="#6b7380"/>
-  <!-- Saeule -->
-  <rect x="26" y="62" width="48" height="22" rx="2.5" fill="#3b4049" stroke="#e9ecef" stroke-width="3"/>
-  <rect x="27.5" y="79.5" width="45" height="3" fill="#23272d"/>
-  <rect x="29.5" y="65" width="19.2" height="2.5" rx="1.2" fill="#6b7380"/>
-  <rect x="27" y="44" width="12" height="18" rx="2.5" fill="#3b4049" stroke="#e9ecef" stroke-width="3"/>
-  <rect x="28.5" y="57.5" width="9" height="3" fill="#23272d"/>
-  <rect x="30.5" y="47" width="4.8" height="2.5" rx="1.2" fill="#6b7380"/>
-  <rect x="44" y="44" width="12" height="18" rx="2.5" fill="#3b4049" stroke="#e9ecef" stroke-width="3"/>
-  <rect x="45.5" y="57.5" width="9" height="3" fill="#23272d"/>
-  <rect x="47.5" y="47" width="4.8" height="2.5" rx="1.2" fill="#6b7380"/>
-  <rect x="61" y="44" width="12" height="18" rx="2.5" fill="#3b4049" stroke="#e9ecef" stroke-width="3"/>
-  <rect x="62.5" y="57.5" width="9" height="3" fill="#23272d"/>
-  <rect x="64.5" y="47" width="4.8" height="2.5" rx="1.2" fill="#6b7380"/>
+  <ellipse cx="50" cy="95" rx="28" ry="3.5" fill="#000000" opacity="0.25"/>
+  <!-- Beine -->
+  <rect x="31" y="79" width="18.5" height="14" rx="1.5" fill="#2a2e35" stroke="#e9ecef" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="50.5" y="79" width="18.5" height="14" rx="1.5" fill="#2a2e35" stroke="#e9ecef" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Huefte -->
+  <rect x="31" y="74" width="38" height="5" rx="1" fill="#2a2e35" stroke="#e9ecef" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Arme -->
+  <polygon points="37,52 30,53 21,69 28,73 34,61" fill="#3b4049" stroke="#e9ecef" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="63,52 70,53 79,69 72,73 66,61" fill="#3b4049" stroke="#e9ecef" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Oberkoerper -->
+  <polygon points="37,51 63,51 69,74 31,74" fill="#3b4049" stroke="#e9ecef" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="39,54 45,54 42,70 35,70" fill="#5d6572" opacity="0.6"/>
+  <!-- Haende -->
+  <circle cx="24" cy="75" r="4.5" fill="#ffd21f" stroke="#e9ecef" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="24" cy="75.5" r="1.8" fill="#d9a800"/>
+  <circle cx="76" cy="75" r="4.5" fill="#ffd21f" stroke="#e9ecef" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="76" cy="75.5" r="1.8" fill="#d9a800"/>
+  <!-- Hals, Noppe und Kopf -->
+  <rect x="45" y="47" width="10" height="5" fill="#ffd21f" stroke="#e9ecef" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="44" y="24" width="12" height="6" rx="1.5" fill="#ffd21f" stroke="#e9ecef" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="38" y="28" width="24" height="21" rx="6" fill="#ffd21f" stroke="#e9ecef" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Gesicht -->
+  <circle cx="45" cy="37" r="1.9" fill="#2b2f36"/>
+  <circle cx="55" cy="37" r="1.9" fill="#2b2f36"/>
+  <path d="M44.5 42.5 Q50 46.5 55.5 42.5" fill="none" stroke="#2b2f36" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Turm: Helm mit Zinnen -->
+  <rect x="35" y="8" width="8" height="10" rx="1" fill="#3b4049" stroke="#e9ecef" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="46" y="8" width="8" height="10" rx="1" fill="#3b4049" stroke="#e9ecef" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="57" y="8" width="8" height="10" rx="1" fill="#3b4049" stroke="#e9ecef" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="35" y="16" width="30" height="17" rx="1" fill="#3b4049" stroke="#e9ecef" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="35" y1="24.5" x2="65" y2="24.5" stroke="#e9ecef" stroke-width="1.5"/>
+  <line x1="50" y1="16" x2="50" y2="24.5" stroke="#e9ecef" stroke-width="1.5"/>
+  <line x1="42" y1="24.5" x2="42" y2="33" stroke="#e9ecef" stroke-width="1.5"/>
+  <line x1="58" y1="24.5" x2="58" y2="33" stroke="#e9ecef" stroke-width="1.5"/>
 </svg>
